@@ -204,3 +204,4 @@ ros2 run nav2_map_server map_saver_cli -f /home/<usuario>/rbot_ws/maps/logistics
 - [ ] Regenerar mapa con cobertura completa del mundo (incluyendo zona restringida)
 - [ ] Validar que `restricted_zone_alert` dispara correctamente con el mapa corregido
 - [ ] Implementar `mission_manager` (patrulla autónoma con waypoints vía `/navigate_to_pose`, detección continua, alerta, regreso al dock)
+# rbot
